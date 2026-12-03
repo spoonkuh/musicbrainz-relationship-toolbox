@@ -2,8 +2,6 @@
 
 This userscript adds a panel above the MusicBrainz release relationship editor to copy relationships across recordings or works and edit matching relationships in bulk. It runs on `musicbrainz.org/release/*/edit-relationships` and subdomains such as the beta and test servers. Actions only stage changes in the editor, so you still review and submit your edits as usual.
 
-[screenshot here]
-
 ## Features
 
 - Copy relationships from one recording or work onto all other recordings or works, or only the selected ones, skipping duplicates and self-links.
@@ -26,7 +24,7 @@ Install a userscript manager such as Tampermonkey or Violentmonkey in your brows
 3. Check "Also clone removals" if you marked relationships for removal on the source and want matching ones removed from the targets.
 4. Click "Paste on all other recordings" (or works), or select target rows first and click "Paste only on other selected recordings" (or works).
 
-[screenshot here]
+![Cloner panel with a source recording set and the paste buttons](screenshots/01.png)
 
 ### Bulk edit
 
@@ -35,7 +33,9 @@ Install a userscript manager such as Tampermonkey or Violentmonkey in your brows
 3. Pick an action in the "to" dropdown: remove the relationship, change its type or instrument/vocal attribute, or set a credit or task. For credits and tasks, type the new value in the text field or leave it blank to clear it.
 4. Click "Apply to all" or "Apply to selected".
 
-[screenshot here]
+![Bulk edit dropdown listing each artist per instrument, with existing credits](screenshots/02.png)
+
+![Result of setting a credited artist for one guitarist, with the undo button](screenshots/03.png)
 
 ### Undo
 
@@ -43,11 +43,8 @@ Click the "Undo" button in the panel to reverse the last paste or bulk edit. The
 
 ## Notes and limitations
 
-- This is an unofficial userscript and is not affiliated with MetaBrainz.
-- It depends on MusicBrainz editor internals (`MB.relationshipEditor`, `MB.tree`, and `MB.linkedEntities`), so a MusicBrainz update may break it.
 - The script only acts on mediums that are currently loaded in the editor. "Paste on all other ..." and "Apply to all ..." stay disabled until all mediums are loaded, though you can still apply changes to selected rows.
-- `node test.js` runs the logic tests. They use fake data, not the live editor.
 
 ## License
 
-[license]
+MIT, see [LICENSE](LICENSE). The collapse icons are from [lucide.dev](https://lucide.dev) (ISC license).
