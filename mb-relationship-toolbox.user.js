@@ -1,10 +1,14 @@
 // ==UserScript==
 // @name         MusicBrainz: Relationship Toolbox
 // @namespace    mb-relationship-toolbox
-// @version      0.2.0
+// @version      0.3.0
 // @description  Copy and bulk-edit relationships of recordings/works in the release relationship editor
 // @match        *://musicbrainz.org/release/*/edit-relationships*
 // @match        *://*.musicbrainz.org/release/*/edit-relationships*
+// @homepageURL  https://github.com/spoonkuh/musicbrainz-relationship-toolbox
+// @supportURL   https://github.com/spoonkuh/musicbrainz-relationship-toolbox/issues
+// @downloadURL  https://raw.githubusercontent.com/spoonkuh/musicbrainz-relationship-toolbox/master/mb-relationship-toolbox.user.js
+// @updateURL    https://raw.githubusercontent.com/spoonkuh/musicbrainz-relationship-toolbox/master/mb-relationship-toolbox.user.js
 // @grant        none
 // @run-at       document-end
 // ==/UserScript==

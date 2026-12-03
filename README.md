@@ -15,7 +15,7 @@ This userscript adds a panel above the MusicBrainz release relationship editor t
 
 ## Install
 
-Install a userscript manager such as Tampermonkey or Violentmonkey in your browser, then install `mb-relationship-toolbox.user.js` from [repo URL].
+Install a userscript manager such as Tampermonkey or Violentmonkey in your browser, then install `mb-relationship-toolbox.user.js` by opening the [raw script](https://raw.githubusercontent.com/spoonkuh/musicbrainz-relationship-toolbox/master/mb-relationship-toolbox.user.js).
 
 ## Usage
 
